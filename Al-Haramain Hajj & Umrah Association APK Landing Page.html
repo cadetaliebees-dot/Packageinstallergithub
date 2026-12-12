@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Welcome to Al-Haramain Hajj &amp; Umrah Association</title>
+  <!-- Load Google Font Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Load Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'BlinkMacSystemFont', 'Segoe UI', 'Roboto', 'sans-serif'],
+          },
+          colors: {
+            void: '#061012',
+            panel: '#081214',
+            card: '#0f1f22',
+            emeraldGlow: '#17b96b',
+            emeraldBright: '#1fd17a',
+            tealSub: '#14b8a6',
+            goldPillBg: '#272617',
+            goldPillBorder: '#4c4620',
+            goldAccent: '#c9a93c',
+          },
+          boxShadow: {
+            emeraldBtn: '0 0 28px rgba(23, 185, 107, 0.36), 0 8px 20px rgba(0, 0, 0, 0.45)',
+            goldBadge: '0 6px 18px rgba(212, 175, 55, 0.24)',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-void text-slate-100 font-sans antialiased min-h-screen flex items-center justify-center p-3 sm:p-6 selection:bg-emeraldGlow/30 selection:text-white">
+  <!-- Main Dark-Slate Card Panel -->
+  <main class="w-full max-w-[440px] bg-panel border border-white/[0.08] rounded-2xl px-5 py-7 sm:px-7 sm:py-8 shadow-2xl">
+    <!-- Brand Header -->
+    <header class="text-center">
+      <!-- Top Gold Squircle Badge with Inline SVG Mecca / Kaaba Logo -->
+      <div
+        class="w-16 h-16 rounded-2xl bg-gradient-to-br from-[#f3d46b] via-[#dfb745] to-[#b88922] text-[#081214] inline-flex items-center justify-center shadow-goldBadge select-none"
+        aria-label="Mecca Kaaba Logo"
+      >
+        <svg
+          class="w-9 h-9"
+          viewBox="0 0 48 48"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          role="img"
+          aria-hidden="true"
+        >
+          <!-- Subtle Top Arch Accent -->
+          <path
+            d="M12 13.5C15.2 10.7 19.4 9 24 9C28.6 9 32.8 10.7 36 13.5"
+            stroke="#5c4209"
+            stroke-width="1.6"
+            stroke-linecap="round"
+            opacity="0.65"
+          />
+          <!-- Kaaba Cube Body -->
+          <rect
+            x="11"
+            y="16"
+            width="26"
+            height="23"
+            rx="2.5"
+            fill="#091315"
+            stroke="#091315"
+            stroke-width="1.5"
+          />
+          <!-- Left Shading Facet -->
+          <path
+            d="M12.5 17.5H16.5V37.5H13.5C12.95 37.5 12.5 37.05 12.5 36.5V17.5Z"
+            fill="#152629"
+          />
+          <!-- Golden Kiswah Band -->
+          <rect
+            x="11.2"
+            y="21.5"
+            width="25.6"
+            height="3.4"
+            fill="#f7dc79"
+          />
+          <!-- Decorative Gold Band Pattern -->
+          <path
+            d="M14.5 23.2H17.5M20.5 23.2H23.5M26.5 23.2H29.5M32.5 23.2H33.5"
+            stroke="#7d590d"
+            stroke-width="1.1"
+            stroke-linecap="round"
+          />
+          <!-- Gold Kaaba Door Detail -->
+          <rect
+            x="26.5"
+            y="27.2"
+            width="5.2"
+            height="10.2"
+            rx="0.9"
+            fill="#e9c44c"
+            stroke="#8a620e"
+            stroke-width="0.9"
+          />
+          <!-- Door Center Line -->
+          <line
+            x1="29.1"
+            y1="28.6"
+            x2="29.1"
+            y2="36"
+            stroke="#8a620e"
+            stroke-width="0.8"
+          />
+          <!-- Base Line -->
+          <line
+            x1="9"
+            y1="39.5"
+            x2="39"
+            y2="39.5"
+            stroke="#5c4209"
+            stroke-width="1.6"
+            stroke-linecap="round"
+            opacity="0.7"
+          />
+        </svg>
+      </div>
+
+      <!-- Official Android App Pill Badge -->
+      <div class="mt-4 mb-5">
+        <span class="inline-block bg-goldPillBg border border-goldPillBorder text-goldAccent text-[11px] font-bold uppercase tracking-[0.14em] px-4 py-1.5 rounded-full">
+          OFFICIAL ANDROID APP
+        </span>
+      </div>
+
+      <!-- Bold White Heading -->
+      <h1 class="text-[24px] sm:text-[27px] font-extrabold text-white leading-[1.22] tracking-tight">
+        Welcome to Al-Haramain Hajj &amp; Umrah Association
+      </h1>
+
+      <!-- Teal-Cyan Subtitle -->
+      <p class="mt-3.5 text-[15px] sm:text-base font-medium text-tealSub leading-snug">
+        For start your earning download your app
+      </p>
+    </header>
+
+    <!-- App Package Details Card -->
+    <section
+      class="mt-6 bg-card border border-white/[0.08] rounded-xl px-4 py-3.5 flex items-center justify-between gap-3"
+      aria-label="App Package Details"
+    >
+      <span class="text-xs font-medium text-slate-400 leading-tight shrink-0">
+        App<br />Package
+      </span>
+      <span class="text-sm sm:text-[15px] font-bold text-slate-100 text-right break-words leading-snug">
+        Mecca.Project.apk (v2.0)
+      </span>
+    </section>
+
+    <!-- Download & Copy Actions -->
+    <section class="mt-4 space-y-3" aria-label="Download Actions">
+      <!-- Primary Glowing Emerald Download Button (direct GitHub release link, no cross-origin download attribute) -->
+      <a
+        id="apkDownloadLink"
+        href="https://github.com/cadetaliebees-dot/Newapka/releases/download/v2.0/Mecca.Project.apk"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="w-full inline-flex items-center justify-center gap-2 bg-gradient-to-b from-emeraldBright to-emeraldGlow hover:brightness-105 active:scale-[0.99] text-white font-bold text-base py-3.5 px-5 rounded-xl shadow-emeraldBtn transition duration-150 cursor-pointer"
+      >
+        <span class="text-lg font-extrabold leading-none" aria-hidden="true">&#8595;</span>
+        <span>Download APK</span>
+      </a>
+
+      <!-- Secondary Copy Direct Download Link Button -->
+      <button
+        type="button"
+        id="copyLinkBtn"
+        class="w-full bg-card/80 hover:bg-card active:scale-[0.99] text-slate-100 border border-white/[0.11] font-semibold text-sm py-3 px-4 rounded-xl transition duration-150 cursor-pointer"
+      >
+        Copy Direct Download Link
+      </button>
+
+      <!-- Clipboard Status Feedback -->
+      <div
+        id="statusMsg"
+        class="text-center text-xs font-medium text-emeraldBright min-h-[1.1rem]"
+        role="status"
+        aria-live="polite"
+      ></div>
+    </section>
+
+    <!-- Divider -->
+    <hr class="mt-3 mb-5 border-white/[0.08]" />
+
+    <!-- Quick Android Installation Steps -->
+    <section aria-label="Quick Android Installation Steps">
+      <h2 class="text-[11px] font-bold uppercase tracking-[0.12em] text-goldAccent mb-3.5">
+        QUICK ANDROID INSTALLATION STEPS
+      </h2>
+
+      <ol class="space-y-3 text-[13.5px] sm:text-sm text-slate-300/90 leading-relaxed">
+        <li class="flex items-start gap-2">
+          <span class="text-slate-400 font-medium shrink-0">1.</span>
+          <span>
+            Tap <strong class="font-bold text-white">Download APK</strong> above and confirm
+            <strong class="font-bold text-white">Download</strong> when prompted for
+            <strong class="font-bold text-white">github.com</strong>.
+          </span>
+        </li>
+        <li class="flex items-start gap-2">
+          <span class="text-slate-400 font-medium shrink-0">2.</span>
+          <span>
+            Open your phone's <strong class="font-bold text-white">Files</strong> or
+            <strong class="font-bold text-white">Downloads</strong> app and tap
+            <strong class="font-bold text-white">Mecca.Project.apk</strong>.
+          </span>
+        </li>
+        <li class="flex items-start gap-2">
+          <span class="text-slate-400 font-medium shrink-0">3.</span>
+          <span>
+            If prompted, enable <strong class="font-bold text-white">Allow from this source</strong> in Settings,
+            then tap <strong class="font-bold text-white">Install</strong>.
+          </span>
+        </li>
+      </ol>
+
+      <!-- Important Wait Notice Box -->
+      <div class="mt-4 bg-card/60 border border-goldPillBorder/70 rounded-xl px-3.5 py-2.5 text-xs text-slate-300 leading-relaxed">
+        <strong class="text-goldAccent font-semibold">Important:</strong> If downloading or installing takes a moment, please stay on the screen and <strong class="text-white">do not press back</strong>—otherwise installation may fail.
+      </div>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      // Copy direct GitHub release download URL to clipboard with execCommand fallback
+      const linkEl = document.getElementById('apkDownloadLink');
+      const copyBtn = document.getElementById('copyLinkBtn');
+      const statusEl = document.getElementById('statusMsg');
+
+      if (!linkEl || !copyBtn || !statusEl) return;
+
+      copyBtn.addEventListener('click', async function () {
+        const directUrl = linkEl.getAttribute('href') || linkEl.href;
+        let copied = false;
+
+        try {
+          if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+            await navigator.clipboard.writeText(directUrl);
+            copied = true;
+          }
+        } catch (err) {
+          copied = false;
+        }
+
+        if (!copied) {
+          try {
+            const tempInput = document.createElement('input');
+            tempInput.type = 'text';
+            tempInput.value = directUrl;
+            tempInput.setAttribute('readonly', '');
+            tempInput.style.position = 'fixed';
+            tempInput.style.opacity = '0';
+            document.body.appendChild(tempInput);
+            tempInput.focus();
+            tempInput.select();
+            tempInput.setSelectionRange(0, tempInput.value.length);
+            copied = document.execCommand('copy');
+            document.body.removeChild(tempInput);
+          } catch (fallbackErr) {
+            copied = false;
+          }
+        }
+
+        statusEl.textContent = copied
+          ? 'Direct download link copied to clipboard.'
+          : 'Unable to copy automatically. Please copy the link manually.';
+      });
+    })();
+  </script>
+</body>
+</html>
